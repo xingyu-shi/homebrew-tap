@@ -2,8 +2,8 @@ class KbDigest < Formula
   desc "Unified, model-agnostic, stdlib-only autonomous KB digest & search core"
   homepage "https://github.com/xingyu-shi/kb-digest-core"
   url "https://github.com/xingyu-shi/kb-digest-core.git",
-      tag:      "v0.2.0",
-      revision: "e5f247c1d000c7359967357234b5012b945dffd7"
+      tag:      "v0.2.1",
+      revision: "0aa12b38ef39b9e9a1834f8e3e0525f6efdccb13"
   head "https://github.com/xingyu-shi/kb-digest-core.git", branch: "main"
 
   depends_on "python@3.14"
