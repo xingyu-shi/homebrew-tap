@@ -3,8 +3,8 @@ class KbDigest < Formula
   homepage "https://github.com/xingyu-shi/kb-digest-core"
   license "MIT"
   url "https://github.com/xingyu-shi/kb-digest-core.git",
-      tag:      "v0.2.2",
-      revision: "1b65f0ce0b22759cd88208d6a6857c6fef3baa78"
+      tag:      "v0.2.3",
+      revision: "e2a817523a043f54362dba12e03bfe3e14b91f95"
   head "https://github.com/xingyu-shi/kb-digest-core.git", branch: "main"
 
   depends_on "python@3.14"
